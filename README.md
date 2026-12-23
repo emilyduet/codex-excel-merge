@@ -6,6 +6,8 @@
 
 ![每月統計](docs/monthly.png)
 
+**影片教學：** [12 份 Excel 一次合併！ChatGPT Codex 實測教學（6 分 24 秒）](https://youtu.be/3kQ6BNWTED4)｜[42 秒短版：49 筆訂單沒算到](https://youtu.be/d4rkIHLE-LY)
+
 ## 三步驟使用
 需要 Python 3.9 以上。**資料全部是假的**，可以放心玩。
 
